@@ -1,0 +1,21 @@
+# Executable files
+main
+app
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+venv/
+
+# Model weights
+*.pt
+*.onnx
+
+# Temporary files
+*.tmp
+
+
